@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Fixed Layout Page</title>
+<style>
+  html, body {
+    width: 1440px;        /* fixed width */
+    min-width: 1440px;
+    margin: 0;
+    padding: 0;
+    overflow-x: auto;     /* horizontal scroll if needed */
+    overflow-y: visible;
+  }
+
+  * {
+    max-width: none !important;
+    max-height: none !important;
+    width: auto !important;
+    height: auto !important;
+  }
+
+  img, video {
+    width: auto !important;
+    height: auto !important;
+  }
+
+  body {
+    font-size: 16px;      /* keeps text size consistent */
+    font-family: sans-serif;
+  }
+
+  /* Example layout blocks */
+  .section {
+    padding: 20px;
+  }
+
+  h1, h2, p {
+    white-space: nowrap;  /* prevents text from wrapping */
+  }
+</style>
+</head>
+<body>
+
+<div class="section">
+  <h1>Fixed Layout Page</h1>
+  <p>All text and images are fixed size. Nothing resizes. Horizontal scroll will appear if screen is smaller than 1440px.</p>
+</div>
+
+<div class="section">
+  <img src="your-image.jpg" alt="Example Image">
+</div>
+
+<div class="section">
+  <h2>Another Section</h2>
+  <p>More fixed content here. Add more sections as needed.</p>
+</div>
+
+</body>
+</html>
